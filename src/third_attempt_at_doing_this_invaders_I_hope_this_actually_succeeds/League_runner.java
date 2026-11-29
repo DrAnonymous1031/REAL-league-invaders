@@ -1,8 +1,5 @@
 package third_attempt_at_doing_this_invaders_I_hope_this_actually_succeeds;
-
-import java.awt.Font;
 import java.awt.Graphics;
-
 import javax.swing.*;
 
 public class League_runner {
@@ -13,7 +10,6 @@ public class League_runner {
 	public void setup() {
 		JFrame beth = new JFrame();
 		JPanel martha = new JPanel();
-		Font titleFont = new Font("Arial", 10, 10);
 		beth.setSize(800,800);
 		beth.setVisible(true);
 		beth.add(martha);
