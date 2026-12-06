@@ -9,12 +9,12 @@ import java.util.Random;
 
 import javax.swing.*;
 public class GamePanel extends JPanel implements ActionListener{ 
-	Font titleFont = new Font("Arial", Font.PLAIN, 10);
+	Font titleFont = new Font("Papyrus", Font.ITALIC, 10);
 	Timer frameDraw = new Timer(1000/60, this);
 	final int MENU = 0;
 	final int GAME = 1;
 	final int END = 2;
-	String monkey = "";
+
 	int currentState = MENU;
 	@Override
 	public void paintComponent(Graphics g){
@@ -39,16 +39,12 @@ public class GamePanel extends JPanel implements ActionListener{
 		g.setColor(Color.black);
 		g.fillRect(0, 0, 800, 800);
 		g.setFont(titleFont);
-		g.setColor(Color.YELLOW);
-		Random ran = new Random();
-		monkey+=(char)(ran.nextInt(93)+32);
-		if(monkey.length()%100==0) {
-			monkey+="\n";
-		}
-		String [] arr = monkey.split("\n");
-		for(int i = 0; i < arr.length; i++ ) {			
-			g.drawString(arr[i], 20, 15*i);
-		}
+		g.setColor(Color.YELLOW);	
+		g.setFont(new Font("Papyrus", 0, 60));
+		g.drawString("LEAGUE INVADERS", 120, 160);
+		g.setFont(new Font("Papyrus", 0, 40));
+		g.drawString("START YOUR GAME", 210, 350);
+		g.drawString("SETTINGS", 300, 450);
 
 	}
 	void drawGameState(Graphics g) {
