@@ -17,11 +17,11 @@ public class League_runner {
 		game.start();
 		beth.add(game);
 		beth.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
 	}
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		League_runner runner= new League_runner();
 		runner.setup();
 	}
-
 }
