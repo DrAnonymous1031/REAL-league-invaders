@@ -45,7 +45,6 @@ public class GamePanel extends JPanel implements ActionListener, KeyListener{
 		g.setFont(new Font("Papyrus", 0, 40));
 		g.drawString("START YOUR GAME", 210, 350);
 		g.drawString("SETTINGS", 300, 450);
-		System.out.print("According to all known laws of aviation, lorem ipsum");
 	}
 	void drawGameState(Graphics g) {
 		
@@ -58,7 +57,6 @@ public class GamePanel extends JPanel implements ActionListener, KeyListener{
 	public void actionPerformed(ActionEvent arg0) {
 		// TODO Auto-generated method stub
 		repaint();
-		System.out.println("Qubit+");
 		if(currentState == MENU){
 		    updateMenuState();
 		}else if(currentState == GAME){
@@ -73,23 +71,24 @@ public class GamePanel extends JPanel implements ActionListener, KeyListener{
 	@Override
 	public void keyPressed(KeyEvent e) {
 		// TODO Auto-generated method stub
-		if (e.getKeyCode()==KeyEvent.VK_ENTER) {
-		    if (currentState == END) {
-		        currentState = MENU;
+		if (e.getKeyCode()==10) {
+		    if (currentState == MENU) {
+		        currentState = END;
+		        System.out.println("nuh uh");
 		    } else {
 		        currentState++;
 		    }
 		}
-		if (e.getKeyCode()==KeyEvent.VK_UP) {
+		if (e.getKeyCode()==87) {
 		    System.out.println("UP");
 		}
-		if (e.getKeyCode()==KeyEvent.VK_UP) {
+		if (e.getKeyCode()==83) {
 		    System.out.println("DOWN");
 		}
-		if (e.getKeyCode()==KeyEvent.VK_UP) {
+		if (e.getKeyCode()==65) {
 		    System.out.println("LEFT");
 		}
-		if (e.getKeyCode()==KeyEvent.VK_UP) {
+		if (e.getKeyCode()==68) {
 		    System.out.println("RIGHT");
 		}
 	}

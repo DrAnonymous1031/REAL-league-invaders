@@ -1,18 +1,20 @@
 package third_attempt_at_doing_this_invaders_I_hope_this_actually_succeeds;
 import java.awt.Graphics;
+import java.awt.event.KeyListener;
+
 import javax.swing.*;
 
 public class League_runner {
 	public League_runner() {
-		GamePanel panel = new GamePanel();
+
 	}
 
 	public void setup() {
 		JFrame beth = new JFrame();
-		JPanel martha = new JPanel();
+		GamePanel panel = new GamePanel();
+		beth.addKeyListener(panel);
 		beth.setSize(800,800);
 		beth.setVisible(true);
-		beth.add(martha);
 		GamePanel game = new GamePanel();
 		game.start();
 		beth.add(game);
